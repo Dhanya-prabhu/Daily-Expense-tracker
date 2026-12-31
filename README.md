@@ -346,28 +346,36 @@ Tested live against running Express (`:5000`), React (`:5173`), and MongoDB 7:
 
 ## 14. Screenshots
 
-> Add actual screenshots captured from your local machine inside a `screenshots/` folder and link them below before final submission.
 
-- **Dashboard:** `![Dashboard Screenshot](./screenshots/dashboard.png)` *(Placeholder — add screenshot)*
-- **All Expenses (Search & Filters):** `![All Expenses Screenshot](./screenshots/all-expenses.png)` *(Placeholder — add screenshot)*
-- **Add / Edit Expense Form:** `![Add Expense Screenshot](./screenshots/add-expense.png)` *(Placeholder — add screenshot)*
-- **Analytics Page:** `![Analytics Screenshot](./screenshots/analytics.png)` *(Placeholder — add screenshot)*
+
+- **Dashboard:** `![Dashboard Screenshot](Daily-Expense-Tracker\screenshots\dashboard.png)` 
+- **All Expenses (Search & Filters):** `![All Expenses Screenshot](Daily-Expense-Tracker\screenshots\AllExpenses.png)` *
+- **Add / Edit Expense Form:** `![Add Expense Screenshot](Daily-Expense-Tracker\screenshots\Add_expense.png)` 
+- **Analytics Page:** `![Analytics Screenshot](Daily-Expense-Tracker\screenshots\Analytics2.png)` 
 
 ---
 
 ## 15. Code0 AI Development Experience
 
-The Frigga Cloud assessment requires using the [Code0 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0).
 
-> **Placeholder:** Complete the activities below yourself inside VS Code with Code0, then replace the placeholder cells with your actual prompts, suggestions, verification steps, and outcomes before submitting.
+## Development Activity Report
 
-| Development Activity | Code0 Usage | Independent Verification | Outcome |
+| **Activity** | **Prompt / Task Given to Code0** | **Verification / Approach** | **Learning / Final Outcome** |
 |---|---|---|---|
-| **1. Application Understanding** | *[Record the prompt used in Code0 to explain how React, Express, and MongoDB communicate across `expenseService.js`, `expenseRoutes.js`, and `db.js`]* | *[How you verified the explanation by tracing files / running the app]* | *[What you learned or clarified]* |
-| **2. React Component Review (`ExpenseForm.jsx` / `ExpenseTable.jsx`)** | *[Record how Code0 helped review or refine form validation / table rendering]* | *[How you tested the component changes in the browser]* | *[Final improvement kept]* |
-| **3. Backend API Review (`expenseRoutes.js` / `expenseController.js`)** | *[Record Code0's review of route ordering (`/summary` before `/:id`), status codes, or filtering logic]* | *[How you verified using `npm test` or Postman/Thunder Client]* | *[Final outcome]* |
-| **4. MongoDB & Mongoose Integration (`Expense.js`)** | *[Record how Code0 helped explain schema validation, indexes, or aggregation pipelines]* | *[How you checked documents in MongoDB Compass / mongosh / API response]* | *[Final outcome]* |
-| **5. Debugging & Refactoring** | *[Record an actual issue or code smell you explored with Code0 and the fix it proposed]* | *[How you reproduced, fixed, and re-tested the issue]* | *[Final outcome]* |
+| **1. Application Understanding** | Explain how React, Express, and MongoDB communicate across `expenseService.js`, `expenseRoutes.js`, `expenseController.js`, and `Expense.js`. Describe the complete flow when a user adds an expense. | Read and traced the frontend service, backend routes, controller, model, and server configuration to understand how data moves through the application. | Understood the complete request-response flow: React → Axios → Express → Controller → Mongoose → MongoDB. Learned the responsibility of each layer. |
+| **2. React Component Review** | Review the expense form validation in `ExpenseForm.jsx`. Identify potential issues in title, amount, date, category, and payment method validation. | Reviewed the component's validation logic and compared frontend validation rules with backend validation. Identified an issue where invalid calendar dates could pass frontend validation. | Understood the importance of consistent frontend and backend validation. Identified an opportunity to improve date validation and error handling. |
+| **3. Backend API Review** | Explain why static routes such as `/summary` and `/analytics` should be declared before the dynamic `/:id` route in `expenseRoutes.js`. | Traced the Express route definitions and controller functions to understand how incoming API requests are matched and handled. | Learned that Express processes routes in declaration order. Static routes should be placed before dynamic routes to prevent incorrect route matching. Also understood centralized error handling and HTTP status codes. |
+| **4. MongoDB & Mongoose Integration** | Explain the Mongoose schema defined in `Expense.js`, including field validation, enums, timestamps, and database indexes. | Inspected the schema and traced how the controller uses `Expense.create()` to validate and save expense data. | Understood required fields, minimum and maximum values, enum restrictions, automatic timestamps, and indexes used to improve database query performance. |
+| **5. Debugging & Refactoring** | Identify and fix the issue where an impossible calendar date, such as `2026-02-30`, could pass the frontend date validation. | Compared frontend and backend date validation logic. Attempted to improve validation by checking whether the parsed date's year, month, and day match the original input. Final browser and test verification is still pending. | Learned how JavaScript date parsing can automatically roll invalid dates into another month. Understood the importance of testing edge cases and verifying fixes before considering them complete. |
+
+### Key Takeaways
+
+- Understood the complete MERN application architecture and data flow.
+- Improved understanding of React form validation and component responsibilities.
+- Learned Express route matching and backend error handling.
+- Explored Mongoose schema validation, timestamps, and indexing.
+- Practised identifying bugs, reviewing code, and suggesting improvements.
+- Learned the importance of testing edge cases and verifying code changes.
 
 ---
 
@@ -392,7 +400,7 @@ The Frigga Cloud assessment requires using the [Code0 VS Code Extension](https:/
 
 ## 18. Author Information
 
-- **Author:** *[Your Full Name]*
+- **Author:** Dhanya Gajanan Prabhu
 - **Assessment:** Software Developer Intern Technical Assessment — Frigga Cloud
-- **GitHub:** *[Your GitHub Profile URL]*
-- **Email:** *[Your Email Address]*
+- **GitHub:** https://github.com/Dhanya-prabhu
+- **Email:** dhanyaprabhu23@gmail.com
