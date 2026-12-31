@@ -357,10 +357,11 @@ Tested live against running Express (`:5000`), React (`:5173`), and MongoDB 7:
 
 ## 15. Code0 AI Development Experience
 
+The Frigga Cloud assessment requires using the [Code0 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0).
 
-## Development Activity Report
+> **Placeholder:** Complete the activities below yourself inside VS Code with Code0, then replace the placeholder cells with your actual prompts, suggestions, verification steps, and outcomes before submitting.
 
-| **Activity** | **Prompt / Task Given to Code0** | **Verification / Approach** | **Learning / Final Outcome** |
+| Development Activity | Code0 Usage | Independent Verification | Outcome |
 |---|---|---|---|
 | **1. Application Understanding** | Explain how React, Express, and MongoDB communicate across `expenseService.js`, `expenseRoutes.js`, `expenseController.js`, and `Expense.js`. Describe the complete flow when a user adds an expense. | Read and traced the frontend service, backend routes, controller, model, and server configuration to understand how data moves through the application. | Understood the complete request-response flow: React → Axios → Express → Controller → Mongoose → MongoDB. Learned the responsibility of each layer. |
 | **2. React Component Review** | Review the expense form validation in `ExpenseForm.jsx`. Identify potential issues in title, amount, date, category, and payment method validation. | Reviewed the component's validation logic and compared frontend validation rules with backend validation. Identified an issue where invalid calendar dates could pass frontend validation. | Understood the importance of consistent frontend and backend validation. Identified an opportunity to improve date validation and error handling. |
