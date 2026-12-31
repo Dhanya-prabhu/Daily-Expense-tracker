@@ -251,8 +251,6 @@ Error:
 
 ## 11. Environment Configuration
 
-Copy the example files and fill in your local values (never commit `.env` files to GitHub):
-
 **Backend (`server/.env`):**
 ```bash
 cp server/.env.example server/.env
@@ -339,27 +337,19 @@ Tested live against running Express (`:5000`), React (`:5173`), and MongoDB 7:
   2. Changed the All Expenses filter bar from 6 cramped columns to a balanced 3-column, 2-row grid.
   3. Added a compact Dashboard table layout (stacking Date & Payment under Title) to prevent horizontal scrolling at 1280px.
   4. Aligned Analytics KPI card top rows on a consistent baseline.
-
-*(Note: Manual Postman / Thunder Client collection verification can also be performed directly against the endpoints documented in Section 9.)*
-
+     
 ---
 
 ## 14. Screenshots
 
-
-
 - **Dashboard:** `![Dashboard Screenshot](Daily-Expense-Tracker\screenshots\dashboard.png)` 
-- **All Expenses (Search & Filters):** `![All Expenses Screenshot](Daily-Expense-Tracker\screenshots\AllExpenses.png)` *
+- **All Expenses (Search & Filters):** `![All Expenses Screenshot](Daily-Expense-Tracker\screenshots\AllExpenses.png)` 
 - **Add / Edit Expense Form:** `![Add Expense Screenshot](Daily-Expense-Tracker\screenshots\Add_expense.png)` 
 - **Analytics Page:** `![Analytics Screenshot](Daily-Expense-Tracker\screenshots\Analytics2.png)` 
 
 ---
 
 ## 15. Code0 AI Development Experience
-
-The Frigga Cloud assessment requires using the [Code0 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0).
-
-> **Placeholder:** Complete the activities below yourself inside VS Code with Code0, then replace the placeholder cells with your actual prompts, suggestions, verification steps, and outcomes before submitting.
 
 | Development Activity | Code0 Usage | Independent Verification | Outcome |
 |---|---|---|---|
